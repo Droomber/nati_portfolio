@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Natnael Tekeste — Information Systems student exploring web development, networking and cybersecurity.">
+  <meta name="theme-color" content="#080d18">
+  <title>Natnael Tekeste | Cybersecurity & Web Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="header">
+    <nav class="nav wrap">
+      <a class="logo" href="#home">NT<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false"><i class="bi bi-list"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#cyber">Cybersecurity</a><a href="#networking">Networking</a>
+        <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Contact <i class="bi bi-arrow-up-right"></i></a>
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle theme"><i class="bi bi-sun"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <div class="profile-photo-frame hero-profile-photo" id="profilePhotoFrame">
+          <img id="profilePhoto" src="Image/photo.png" alt="Portrait of Natnael Tekeste">
+          <div class="photo-placeholder" id="photoPlaceholder"><i class="bi bi-person-bounding-box"></i><b>YOUR PROFILE PHOTO</b><span>Add your picture as <code>profile-photo.jpg</code> inside the assets folder.</span></div>
+        </div>
+        <div class="status"><span></span> INFORMATION SYSTEMS STUDENT · ALWAYS LEARNING</div>
+        <p class="mono intro">Hello, world. I'm</p>
+        <h1>Natnael<br><em>Tekeste.</em></h1>
+        <h2>I explore <span id="typed">Cybersecurity</span><b class="cursor">_</b></h2>
+        <p class="hero-text">I’m an Information Systems student who enjoys understanding how technology works — from the websites people use to the networks and systems running behind them.</p>
+        <p class="hero-text">I learn by experimenting, building small projects, solving practice challenges, and documenting what I discover. My goal is to grow into a thoughtful developer and security-minded technologist.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Explore my work <i class="bi bi-arrow-down-right"></i></a><a class="button secondary" href="#about">My story</a></div>
+        <div class="socials">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="#contact" aria-label="Email"><i class="bi bi-envelope"></i></a>
+          <span class="social-note">Replace these with your real profile links</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="grid-glow"></div>
+        <div class="terminal">
+          <div class="terminal-bar"><div><i></i><i></i><i></i></div><span>natnael@portfolio: ~</span><span>•••</span></div>
+          <div class="terminal-body">
+            <p><span class="muted">┌──(</span><b>natnael㉿kali</b><span class="muted">)-[~]</span></p>
+            <p><span class="prompt">$</span> whoami</p><p class="output">Information Systems Student</p>
+            <p><span class="prompt">$</span> interests --list</p>
+            <p class="output">[+] Web Development<br>[+] Cybersecurity fundamentals<br>[+] Networking &amp; Linux<br>[+] CTF learning labs</p>
+            <p><span class="prompt">$</span> current_focus</p><p class="output">Learn • Build • Practice • Document</p>
+            <p><span class="prompt">$</span> <span class="blink">_</span></p>
+          </div>
+        </div>
+        <div class="float-card"><i class="bi bi-shield-check"></i><span>Curiosity with<br><b>responsibility</b></span></div>
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      </div>
+      <div class="hero-foot mono"><span>BASED IN ETHIOPIA</span><span>SCROLL TO EXPLORE <i class="bi bi-arrow-down"></i></span></div>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="section-tag mono">01 / THE PERSON BEHIND THE SCREEN</div>
+      <div class="about-grid">
+        <div class="about-visual">
+          <h2 class="section-title">Curious by nature.<br><em>Practical by choice.</em></h2>
+        </div>
+        <div class="about-copy">
+          <p class="lead">I’m not presenting myself as an expert. I’m documenting a real learning journey — one concept, one lab, and one project at a time.</p>
+          <p>I’m interested in the connection between software, data, networks, and security. I enjoy starting with the fundamentals, asking why something works, then testing my understanding through hands-on practice.</p>
+          <p>When I use Kali Linux, explore security tools, or work through a CTF exercise, I do it in legal practice environments and focus on understanding the concepts. I believe technical skill should come with patience, ethics, and responsibility.</p>
+          <div class="quote-card"><span>MY PERSONAL NOTE</span><p>“I don’t need to know everything today. I just need to stay curious, keep practicing, and make the next project better than the last.”</p></div>
+        </div>
+      </div>
+      <div class="fact-row"><div><b>01</b><span>Learn through practice</span></div><div><b>02</b><span>Build useful things</span></div><div><b>03</b><span>Think ethically</span></div><div><b>04</b><span>Keep improving</span></div></div>
+    </section>
+
+    <section class="section dark-section" id="cyber">
+      <div class="wrap">
+        <div class="section-tag mono">02 / SECURITY INTERESTS</div>
+        <div class="section-heading"><h2 class="section-title">Exploring the<br><em>cybersecurity world.</em></h2><p>I’m developing a foundation in Linux, security concepts, and practical problem-solving. These are areas I’m studying — not claims of professional certification.</p></div>
+        <div class="cyber-grid">
+          <article class="cyber-card"><div class="card-icon"><i class="bi bi-terminal"></i></div><span class="mono tiny">01 / OPERATING SYSTEM</span><h3>Kali Linux</h3><p>Learning Linux navigation, permissions, processes, package management, and how a security-focused operating system is organized.</p><div class="mini-tags"><span>Terminal</span><span>Linux basics</span><span>CLI</span></div></article>
+          <article class="cyber-card"><div class="card-icon"><i class="bi bi-tools"></i></div><span class="mono tiny">02 / TOOL AWARENESS</span><h3>Security tools</h3><p>Studying what tools such as Wireshark and Burp Suite are designed to help analyze, and how to use them responsibly in authorized labs.</p><div class="mini-tags"><span>Wireshark</span><span>Burp Suite</span><span>Analysis</span></div></article>
+          <article class="cyber-card"><div class="card-icon"><i class="bi bi-flag"></i></div><span class="mono tiny">03 / PRACTICE</span><h3>CTF challenges</h3><p>Interested in beginner-friendly Capture The Flag exercises that teach investigation, web concepts, Linux, and logical problem-solving in safe sandboxes.</p><div class="mini-tags"><span>CTF</span><span>Problem solving</span><span>Write-ups</span></div></article>
+          <article class="cyber-card"><div class="card-icon"><i class="bi bi-shield-lock"></i></div><span class="mono tiny">04 / MINDSET</span><h3>Ethical security</h3><p>Learning about secure configuration, privacy, responsible disclosure, and why permission and scope matter in every security activity.</p><div class="mini-tags"><span>Ethics</span><span>Defensive mindset</span><span>Privacy</span></div></article>
+        </div>
+        <div class="ethics-note"><i class="bi bi-info-circle"></i><p><b>My rule:</b> I only test systems I own or have explicit permission to assess, and I keep practice work inside intentionally vulnerable labs and CTF environments.</p></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="networking">
+      <div class="section-tag mono">03 / NETWORKING</div>
+      <div class="section-heading"><h2 class="section-title">Understanding how<br><em>everything connects.</em></h2><p>Networking is one of the foundations behind web applications and cybersecurity. I’m learning the building blocks step by step.</p></div>
+      <div class="network-panel">
+        <div class="network-visual">
+          <div class="network-node node-internet"><i class="bi bi-globe2"></i><span>Internet</span></div>
+          <div class="network-lines"><i></i><i></i><i></i></div>
+          <div class="network-node node-router"><i class="bi bi-router"></i><span>Router</span></div>
+          <div class="network-branches"><i></i><i></i><i></i></div>
+          <div class="device-row"><div class="network-node"><i class="bi bi-laptop"></i><span>PC</span></div><div class="network-node"><i class="bi bi-phone"></i><span>Phone</span></div><div class="network-node"><i class="bi bi-server"></i><span>Server</span></div></div>
+          <div class="diagram-caption mono">A SIMPLE NETWORK — CONCEPTUAL VIEW</div>
+        </div>
+        <div class="network-topics">
+          <div><span>01</span><section><h3>IP addressing &amp; subnet basics</h3><p>How devices are identified and grouped on a network.</p></section></div>
+          <div><span>02</span><section><h3>DNS, HTTP &amp; HTTPS</h3><p>How names resolve and how browsers communicate with websites.</p></section></div>
+          <div><span>03</span><section><h3>Routing &amp; switching</h3><p>How data moves between devices and networks.</p></section></div>
+          <div><span>04</span><section><h3>Packet analysis</h3><p>Learning to read network conversations with controlled sample traffic.</p></section></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="wrap">
+        <div class="section-tag mono">04 / CURRENT TOOLKIT</div>
+        <div class="section-heading"><h2 class="section-title">Skills in <em>progress.</em></h2><p>These represent areas I’m actively studying and practicing. Adjust the labels as your experience grows.</p></div>
+        <div class="skills-grid">
+          <div class="skill"><i class="bi bi-code-slash"></i><div><h3>HTML / CSS</h3><p>Semantic structure, responsive layouts, styling</p></div><span>WEB</span></div>
+          <div class="skill"><i class="bi bi-braces"></i><div><h3>JavaScript</h3><p>DOM, events, logic, browser APIs</p></div><span>WEB</span></div>
+          <div class="skill"><i class="bi bi-server"></i><div><h3>Node.js</h3><p>HTTP, Express fundamentals, REST APIs</p></div><span>BACKEND</span></div>
+          <div class="skill"><i class="bi bi-database"></i><div><h3>SQL / Databases</h3><p>Queries, relationships, CRUD, data modeling</p></div><span>DATA</span></div>
+          <div class="skill"><i class="bi bi-ubuntu"></i><div><h3>Linux / Kali</h3><p>Terminal navigation, files, permissions</p></div><span>SYSTEMS</span></div>
+          <div class="skill"><i class="bi bi-diagram-3"></i><div><h3>Networking</h3><p>IP, DNS, protocols, packet fundamentals</p></div><span>NETWORK</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects">
+      <div class="section-tag mono">05 / BUILD LOG</div>
+      <div class="section-heading"><h2 class="section-title">Small projects.<br><em>Real progress.</em></h2><p>A growing collection from beginner exercises to intermediate applications. Add repository links and screenshots as each project is completed.</p></div>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all">All</button><button class="filter" data-filter="beginner">Beginner</button><button class="filter" data-filter="intermediate">Intermediate</button><button class="filter" data-filter="web">Web</button><button class="filter" data-filter="database">Database</button><button class="filter" data-filter="network">Networking</button>
+      </div>
+      <div class="project-grid" id="projectGrid">
+        <article class="project" data-level="beginner" data-type="web"><div class="project-art art-clock"><i class="bi bi-clock-history"></i><span>01 / BEGINNER</span></div><div class="project-info"><div class="project-label">HTML · CSS · JAVASCRIPT</div><h3>Digital Clock</h3><p>A live clock that displays the current time and updates every second.</p><a href="#" class="repo-link" aria-label="Add Digital Clock repository link">Add repository <i class="bi bi-arrow-up-right"></i></a></div></article>
+        <article class="project" data-level="beginner" data-type="web"><div class="project-art art-todo"><i class="bi bi-list-check"></i><span>02 / BEGINNER</span></div><div class="project-info"><div class="project-label">JAVASCRIPT · LOCAL STORAGE</div><h3>To-Do List</h3><p>Create, complete, edit, and remove tasks while saving them in the browser.</p><a href="#" class="repo-link">Add repository <i class="bi bi-arrow-up-right"></i></a></div></article>
+        <article class="project" data-level="beginner" data-type="database"><div class="project-art art-library"><i class="bi bi-journal-bookmark"></i><span>03 / BEGINNER</span></div><div class="project-info"><div class="project-label">SQL · DATABASE DESIGN</div><h3>Library Database</h3><p>Tables for books, authors, members, borrowing, returns, and availability.</p><a href="#" class="repo-link">Add repository <i class="bi bi-arrow-up-right"></i></a></div></article>
+        <article class="project" data-level="beginner" data-type="network"><div class="project-art art-network"><i class="bi bi-diagram-3"></i><span>04 / BEGINNER</span></div><div class="project-info"><div class="project-label">NETWORKING · DOCUMENTATION</div><h3>Home Network Map</h3><p>Draw and explain a small home network, including router, clients, and server roles.</p><a href="#" class="repo-link">Add repository <i class="bi bi-arrow-up-right"></i></a></div></article>
+        <article class="project" data-level="intermediate" data-type="web"><div class="project-art art-weather"><i class="bi bi-cloud-sun"></i><span>05 / INTERMEDIATE</span></div><div class="project-info"><div class="project-label">JAVASCRIPT · API</div><h3>Weather Dashboard</h3><p>A responsive dashboard that retrieves and presents weather data from a public API.</p><a href="#" class="repo-link">Add repository <i class="bi bi-arrow-up-right"></i></a></div></article>
+        <article class="project" data-level="intermediate" data-type="database"><div class="project-art art-bank"><i class="bi bi-bank"></i><span>06 / INTERMEDIATE</span></div><div class="project-info"><div class="project-label">NODE.JS · POSTGRESQL</div><h3>Banking Practice App</h3><p>A learning application for accounts, transaction history, and safe validation of transfers.</p><a href="#" class="repo-link">Add repository <i class="bi bi-arrow-up-right"></i></a></div></article>
+        <article class="project" data-level="intermediate" data-type="web"><div class="project-art art-market"><i class="bi bi-shop-window"></i><span>07 / INTERMEDIATE</span></div><div class="project-info"><div class="project-label">NODE.JS · MONGODB</div><h3>EthoMarket</h3><p>An e-commerce learning project presenting Ethiopian cultural products and an order workflow.</p><a href="https://droomber.github.io/Ethioshop/" target="_blank" rel="noopener noreferrer" class="repo-link">View project <i class="bi bi-arrow-up-right"></i></a></div></article>
+        <article class="project" data-level="intermediate" data-type="network"><div class="project-art art-packet"><i class="bi bi-activity"></i><span>08 / INTERMEDIATE</span></div><div class="project-info"><div class="project-label">WIRESHARK · NETWORKING</div><h3>Packet Analysis Notes</h3><p>A documented study of sample traffic, protocol layers, DNS lookups, and HTTP requests.</p><a href="#" class="repo-link">Add repository <i class="bi bi-arrow-up-right"></i></a></div></article>
+      </div>
+      <p class="project-footnote mono">PROJECT STATUS: LEARNING / BUILDING / DOCUMENTING — NOT EVERY IDEA IS COMPLETED YET.</p>
+    </section>
+
+    <section class="section dark-section journey-section">
+      <div class="wrap">
+        <div class="section-tag mono">06 / WHAT'S NEXT</div><h2 class="section-title">The journey is <em>still loading.</em></h2>
+        <div class="journey-grid"><div><b>01</b><h3>Strengthen foundations</h3><p>Improve JavaScript, SQL, Linux, and networking fundamentals.</p></div><div><b>02</b><h3>Build complete apps</h3><p>Connect frontends, backend APIs, databases, and deployment.</p></div><div><b>03</b><h3>Practice security safely</h3><p>Learn through authorized labs, CTFs, and clear write-ups.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section wrap contact-section" id="contact">
+      <div class="section-tag mono">07 / GET IN TOUCH</div>
+      <div class="contact-grid"><div><h2 class="section-title">Have an idea?<br><em>Let's connect.</em></h2><p class="contact-intro">I’m open to thoughtful conversations about learning, technology, projects, and collaboration.</p><div class="contact-links"><a href="https://github.com/" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i> GitHub <i class="bi bi-arrow-up-right"></i></a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i> LinkedIn <i class="bi bi-arrow-up-right"></i></a><a href="mailto:your.email@example.com"><i class="bi bi-envelope"></i> Email <i class="bi bi-arrow-up-right"></i></a></div></div>
+      <form class="contact-form" id="contactForm"><label for="visitorName">Your name</label><input id="visitorName" required placeholder="Name"><label for="visitorEmail">Your email</label><input id="visitorEmail" type="email" required placeholder="name@example.com"><label for="visitorMessage">Message</label><textarea id="visitorMessage" rows="5" required placeholder="What would you like to discuss?"></textarea><button class="button primary" type="submit">Prepare email <i class="bi bi-send"></i></button><p class="form-hint" id="formHint">This opens your email application; it does not store submissions.</p></form></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="logo" href="#home">NT<span>.</span></a><p>Curiosity → Practice → Progress</p><span class="mono">© <span id="year"></span> NATNAEL TEKESTE</span></div></footer>
+  <button class="to-top" id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <script src="js/main.js"></script>
+</body>
+</html>
